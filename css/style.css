@@ -1,0 +1,795 @@
+/* Main styles for Hermela's portfolio */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f1e9;
+  color: #30251f;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.site-header {
+  background: #f5f1e9;
+  border-bottom: 1px solid #d8cfc2;
+}
+
+.nav-wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 18px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.brand {
+  font-family: "Palatino Linotype", "Book Antiqua", serif;
+  font-size: 24px;
+  font-weight: bold;
+  text-align: left;
+}
+
+.brand span {
+  color: #8b5e45;
+  
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+nav a {
+  color: #55483e;
+  font-size: 14px;
+}
+
+nav a:hover,
+nav a.active {
+  color: #9a6244;
+  text-decoration: underline;
+}
+
+.home-page {
+  background: #382920;
+  color: #f5f1e9;
+}
+
+.home-page .site-header {
+  background: #382920;
+  border-color: #665247;
+}
+
+.home-page .brand,
+.home-page nav a {
+  color: #f5f1e9;
+}
+
+.home-page nav a:hover,
+.home-page nav a.active {
+  color: #e0bda2;
+}
+
+.home-hero {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 65px 25px;
+  display: flex;
+  align-items: center;
+  gap: 55px;
+}
+
+.hero-copy {
+  flex: 1;
+}
+
+.eyebrow {
+  color: #8a624b;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin: 0 0 15px;
+}
+
+.light-eyebrow {
+  color: #d9b99f;
+}
+
+.home-hero h1,
+.page-hero h1 {
+  font-family: "Palatino Linotype", "Book Antiqua", serif;
+  font-size: 52px;
+  font-weight: normal;
+  line-height: 1.15;
+  margin: 0 0 20px;
+}
+
+.home-hero h1 em,
+.page-hero h1 em {
+  color: #d9b99f;
+  font-weight: normal;
+}
+
+.hero-role {
+  color: #e0c9b7;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.hero-lead {
+  max-width: 520px;
+  color: #f0e8df;
+  line-height: 1.8;
+}
+
+.hero-small {
+  color: #d4c4b7;
+  font-size: 14px;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 16px;
+  border: 1px solid #e6d8ca;
+  font-size: 14px;
+}
+
+.button-cream {
+  background: #f5f1e9;
+  color: #382920;
+}
+
+.button-ghost {
+  color: #f5f1e9;
+}
+
+.home-verse {
+  border-top: 1px solid #665247;
+  margin-top: 35px;
+  padding-top: 15px;
+  max-width: 390px;
+}
+
+.verse-mark {
+  color: #d9b99f;
+  font-family: Georgia, serif;
+  font-size: 30px;
+}
+
+.home-verse p {
+  font-family: Georgia, serif;
+  margin: 0;
+}
+
+.home-verse small {
+  color: #d4c4b7;
+  font-size: 11px;
+}
+
+.hero-photo-wrap {
+  width: 40%;
+  padding: 10px;
+  border: 1px solid #8a7567;
+}
+
+.hero-photo-wrap img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.photo-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: #e0c9b7;
+  font-size: 10px;
+  padding: 8px 2px 0;
+}
+
+.hero-index {
+  display: none;
+}
+
+.section-pad {
+  padding: 65px 25px;
+}
+
+.home-intro {
+  background: #f5f1e9;
+  color: #30251f;
+}
+
+.home-intro > .eyebrow,
+.intro-columns,
+.home-links,
+.journey-heading,
+.journey-line,
+.projects-grid,
+.projects-bottom,
+.business-section,
+.beyond-section,
+.contact-section {
+  max-width: 1050px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.intro-columns {
+  display: flex;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+.intro-columns h2,
+.journey-heading h2,
+.contact-intro h2 {
+  font-family: "Palatino Linotype", "Book Antiqua", serif;
+  font-size: 38px;
+  font-weight: normal;
+  line-height: 1.2;
+  margin: 0 0 15px;
+}
+
+.intro-columns > div {
+  max-width: 500px;
+}
+
+.intro-columns p,
+.journey-heading > p,
+.journey-content p,
+.about-note p,
+.project-info p,
+.business-brief > p,
+.beyond-copy p,
+.contact-intro > p,
+.contact-row p {
+  color: #66594f;
+}
+
+.text-link {
+  display: inline-block;
+  border-bottom: 1px solid #8a624b;
+  padding-bottom: 3px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.home-links {
+  display: flex;
+  gap: 15px;
+  margin-top: 40px;
+}
+
+.home-links a {
+  flex: 1;
+  padding: 18px;
+  border: 1px solid #d8cfc2;
+}
+
+.home-links span,
+.home-links small,
+.home-links strong {
+  display: block;
+}
+
+.home-links span {
+  color: #9a6244;
+  font-size: 12px;
+}
+
+.home-links strong {
+  margin: 8px 0;
+  font-family: Georgia, serif;
+  font-size: 18px;
+}
+
+.home-links small {
+  color: #66594f;
+}
+
+.page-hero {
+  padding: 65px 25px;
+  position: relative;
+}
+
+.page-hero-inner {
+  max-width: 1050px;
+  margin: auto;
+}
+
+.page-hero h1 {
+  max-width: 750px;
+}
+
+.page-lead {
+  max-width: 600px;
+  line-height: 1.8;
+}
+
+.brown-hero {
+  background: #382920;
+  color: #f5f1e9;
+}
+
+.brown-hero .page-lead {
+  color: #e3d7cd;
+}
+
+.cream-hero {
+  background: #e9e0d4;
+  color: #30251f;
+}
+
+.cream-hero h1 em {
+  color: #8a624b;
+}
+
+.cream-hero .page-lead {
+  color: #66594f;
+}
+
+.page-hero-note {
+  max-width: 1050px;
+  margin: 25px auto 0;
+  color: #bba28f;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.journey-heading {
+  margin-bottom: 35px;
+}
+
+.journey-line {
+  border-left: 2px solid #cdb9a7;
+  margin-left: max(calc((100% - 1050px) / 2), 25px);
+  padding-left: 25px;
+}
+
+.journey-item {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+  margin-bottom: 35px;
+}
+
+.journey-logo {
+  width: 105px;
+  min-width: 105px;
+  height: 105px;
+  background: white;
+  border: 1px solid #d8cfc2;
+  padding: 8px;
+}
+
+.journey-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.journey-step,
+.project-kind {
+  color: #946849;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.journey-content h3 {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  margin: 5px 0;
+}
+
+.journey-connector {
+  display: none;
+}
+
+.about-note {
+  background: #382920;
+  color: #f5f1e9;
+  padding: 60px 25px;
+}
+
+.about-note-inner {
+  max-width: 800px;
+  margin: auto;
+}
+
+.about-note h2,
+.beyond-ending h2 {
+  font-family: "Palatino Linotype", "Book Antiqua", serif;
+  font-size: 34px;
+  font-weight: normal;
+}
+
+.about-note p {
+  color: #e3d7cd;
+}
+
+.projects-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.project-card {
+  width: calc(33.333% - 15px);
+  border: 1px solid #d8cfc2;
+  background: #fbf9f5;
+}
+
+.project-screen {
+  min-height: 125px;
+  padding: 25px;
+  background: #e9e0d4;
+  color: #382920;
+  font-family: Georgia, serif;
+  font-size: 22px;
+}
+
+.screen-queue { background: #dfd1c2; }
+.screen-learn { background: #e8e3d7; }
+.screen-sales { background: #d9d0c5; }
+
+.project-info {
+  padding: 20px;
+}
+
+.project-info h2 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: normal;
+  margin: 8px 0;
+}
+
+.project-tags span {
+  display: inline-block;
+  border: 1px solid #d8cfc2;
+  padding: 4px 8px;
+  margin: 4px 3px 0 0;
+  font-size: 12px;
+}
+
+.projects-bottom {
+  border-top: 1px solid #d8cfc2;
+  margin-top: 35px;
+  padding-top: 20px;
+  color: #66594f;
+}
+
+.business-section {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.business-card-image {
+  width: 48%;
+}
+
+.business-card-image img {
+  width: 100%;
+  height: auto;
+}
+
+.business-brief {
+  flex: 1;
+}
+
+.business-brief h2,
+.beyond-copy h2 {
+  font-family: "Palatino Linotype", "Book Antiqua", serif;
+  font-size: 34px;
+  font-weight: normal;
+  margin: 5px 0 12px;
+}
+
+.business-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.business-contact a {
+  border-bottom: 1px solid #d8cfc2;
+  padding-bottom: 8px;
+}
+
+.business-contact span,
+.contact-row > span {
+  color: #946849;
+  font-size: 11px;
+  font-weight: bold;
+  margin-right: 12px;
+}
+
+.beyond-feature {
+  display: flex;
+  align-items: center;
+  gap: 45px;
+  margin-bottom: 55px;
+  padding: 22px;
+  background: #eee5da;
+  border-left: 7px solid #382920;
+}
+
+.beyond-feature:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.beyond-image {
+  width: 42%;
+}
+
+.beyond-image img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-top: 8px solid #6b4936;
+  border-left: 8px solid #6b4936;
+}
+
+.beyond-copy {
+  flex: 1;
+}
+
+.beyond-copy blockquote {
+  color: #8a624b;
+  font-family: Georgia, serif;
+  font-style: italic;
+  margin-left: 0;
+  padding-left: 12px;
+  border-left: 3px solid #8a624b;
+}
+
+.beyond-ending {
+  background: #382920;
+  color: #f5f1e9;
+  text-align: center;
+  padding: 55px 25px;
+}
+
+.beyond-ending p:last-child {
+  color: #e3d7cd;
+}
+
+.contact-section {
+  display: flex;
+  gap: 60px;
+  border-bottom: 1px solid #d8cfc2;
+}
+
+.contact-intro,
+.contact-details {
+  flex: 1;
+}
+
+.contact-form-section {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: flex;
+  gap: 55px;
+  align-items: flex-start;
+}
+
+.contact-form-heading {
+  flex: 1;
+  border-top: 8px solid #382920;
+  padding-top: 18px;
+}
+
+.contact-form-heading h2 {
+  font-family: "Palatino Linotype", "Book Antiqua", serif;
+  font-size: 34px;
+  font-weight: normal;
+  margin: 0 0 12px;
+}
+
+.contact-form-heading p:last-child {
+  color: #66594f;
+  max-width: 350px;
+}
+
+.message-form {
+  flex: 1.2;
+  background: #eee5da;
+  border: 1px solid #d8cfc2;
+  border-top: 8px solid #382920;
+  padding: 25px;
+}
+
+.form-two-columns {
+  display: flex;
+  gap: 15px;
+}
+
+.form-field {
+  flex: 1;
+  margin-bottom: 17px;
+}
+
+.form-field label {
+  display: block;
+  margin-bottom: 6px;
+  color: #49372c;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #c9b9a9;
+  background: #fbf9f5;
+  color: #30251f;
+  font: 14px Arial, sans-serif;
+}
+
+.form-field textarea {
+  resize: vertical;
+}
+
+.form-button {
+  padding: 11px 20px;
+  border: 1px solid #382920;
+  background: #382920;
+  color: #f5f1e9;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.form-button:hover {
+  background: #6b4936;
+}
+
+
+.contact-intro > p {
+  max-width: 420px;
+}
+
+.contact-note,
+.contact-edit-note {
+  color: #8a624b;
+  font-size: 13px;
+  margin-top: 25px;
+}
+
+.contact-row {
+  border-bottom: 1px solid #d8cfc2;
+  padding: 12px 0;
+}
+
+.contact-row p {
+  display: inline-block;
+  margin: 0;
+}
+
+.contact-row small {
+  display: block;
+  color: #8a8179;
+}
+
+.contact-edit-note {
+  font-size: 11px;
+}
+
+.site-footer {
+  background: #e9e0d4;
+  color: #66594f;
+  padding: 18px 25px;
+  font-size: 12px;
+}
+
+.footer-inner {
+  max-width: 1050px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+@media (max-width: 750px) {
+  .nav-wrap {
+    display: block;
+    text-align: center;
+  }
+  nav {
+    justify-content: center;
+    margin-top: 12px;
+    gap: 12px;
+  }
+  .home-hero,
+  .intro-columns,
+  .business-section,
+  .contact-section,
+  .contact-form-section,
+  .beyond-feature,
+  .beyond-feature:nth-child(even) {
+    display: block;
+  }
+  .contact-form-heading {
+    margin-bottom: 25px;
+  }
+  .form-two-columns {
+    display: block;
+  }
+  .beyond-feature {
+    padding: 15px;
+  }
+  .home-hero h1,
+  .page-hero h1 {
+    font-size: 40px;
+  }
+  .hero-photo-wrap {
+    width: 100%;
+    max-width: 420px;
+    margin: 35px auto 0;
+  }
+  .hero-photo-wrap img {
+    height: 360px;
+  }
+  .intro-columns > div {
+    margin-top: 20px;
+  }
+  .home-links {
+    display: block;
+  }
+  .home-links a {
+    display: block;
+    margin-bottom: 12px;
+  }
+  .project-card {
+    width: 100%;
+  }
+  .business-card-image,
+  .beyond-image {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  .beyond-image img {
+    height: 250px;
+  }
+  .journey-line {
+    margin-left: 25px;
+  }
+  .journey-item {
+    display: block;
+  }
+  .journey-logo {
+    margin-bottom: 15px;
+  }
+  .footer-inner {
+    display: block;
+    text-align: left;
+    padding-left: 20px;
+
+  }
+}
