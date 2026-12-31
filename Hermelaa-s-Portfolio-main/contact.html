@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Contact | Hermela</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="site-header"><div class="nav-wrap">
+<a class="brand" href="index.html"><span>H.</span> Hermela</a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="business.html">Business</a><a href="beyond.html">Beyond</a><a class="active" href="contact.html">Contact</a></nav>
+</div></header>
+<main>
+<section class="page-hero brown-hero contact-hero"><div class="page-hero-inner"><p class="eyebrow light-eyebrow">CONTACT</p><h1>Let's Connect</h1><p class="page-lead">For a project, an opportunity, a question or an idea worth discussing feel free to reach out.</p></div><div class="page-hero-note"></div></section>
+<section class="section-pad contact-section">
+  <div class="contact-intro"><p class="eyebrow"></p><h2>I'd be glad to<br>hear from you.</h2><p>I'm interested in learning opportunities, meaningful collaborations, software and business ideas and conversations with people who enjoy building things thoughtfully.</p><div class="contact-note"></div></div>
+  <div class="contact-details">
+    <div class="contact-row"><span>LOCATION</span><p>Bahir Dar, Ethiopia <small></p></div>
+    <div class="contact-row"><span>EMAIL</span><p><a href="mailto:Hermelaagetnet@gmail.com">Hermelaagetnet@gmail.com</a></p></div>
+    <div class="contact-row"><span>GITHUB</span><p><a href="https://github.com/byhermela" target="_blank" rel="noopener">byhermela</a></p></div>
+    <div class="contact-row"><span>LINKEDIN</span><p><a href="https://www.linkedin.com/in/hermela-a-85491324a?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener"></a></p></div>
+  </div>
+</section>
+<section class="section-pad contact-form-section">
+  <div class="contact-form-heading">
+    <p class="eyebrow">SEND A MESSAGE</p>
+    <h2>A note from you</h2>
+  </div>
+  
+  <form class="message-form" action="contact.php" method="post" onsubmit="return checkForm();" >
+    <div class="form-two-columns">
+      <div class="form-field">
+        <label for="visitor-name">Your name</label>
+        <input type="text" id="visitor-name" name="name" placeholder="Write your name">
+      </div>
+      <div class="form-field">
+        <label for="visitor-email">Your email</label>
+        <input type="email" id="visitor-email" name="email" placeholder="name@example.com">
+      </div>
+    </div>
+    <div class="form-field">
+      <label for="message-topic">What is this about?</label>
+      <input type="text" id="message-topic" name="topic" placeholder="A project, an idea, or sofa cleaning">
+    </div>
+    <div class="form-field">
+      <label for="visitor-message">Your message</label>
+      <textarea id="visitor-message" name="message" rows="6" placeholder="Write your message here"></textarea>
+    </div>
+    <button class="form-button" type="submit">Submit message</button>
+  </form>
+</section>
+</main><footer class="site-footer"><div class="footer-inner"><span>© 2026 Hermela. </span><span> Thank you for stopping by.</span></div></footer>
+<script src="js/script.js"></script>
+</body></html>
